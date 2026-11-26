@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Word Search &amp; Chill Case Study | Illusion Interactive</title>
+  <meta name="description" content="How Illusion Interactive developed and published Word Search &amp; Chill, an original Android puzzle game built in Unity." />
+  <meta name="theme-color" content="#35206b" />
+  <link rel="icon" href="../../assets/brand/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../../assets/studio.css" />
+  <link rel="canonical" href="https://illusioninteractive.games/work/word-search-and-chill/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Illusion Interactive" />
+  <meta property="og:title" content="Word Search &amp; Chill Case Study | Illusion Interactive" />
+  <meta property="og:description" content="An original Unity puzzle game, from gameplay and progression systems to Google Play release." />
+  <meta property="og:url" content="https://illusioninteractive.games/work/word-search-and-chill/" />
+  <meta property="og:image" content="https://illusioninteractive.games/assets/brand/illusion-social-preview.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Primary navigation">
+      <a href="../../" aria-label="Illusion Interactive home"><img class="wordmark" src="../../assets/brand/illusion-wordmark.png" width="1942" height="809" alt="illusion" /></a>
+      <div class="nav-links"><a href="../../#games">Games</a><a href="../../#studio">Studio</a><a class="nav-work" href="../../services/">Work With Us</a></div>
+    </nav>
+  </header>
+  <main id="main" class="development-page">
+    <section class="hero development-hero" aria-labelledby="case-title">
+      <div class="wrap development-split">
+        <div>
+          <p class="section-label">Case study · Original studio release</p>
+          <h1 id="case-title">Word Search &amp; Chill</h1>
+          <p>A casual Android puzzle game built in Unity. Players trace words across a letter grid, meet timed objectives, and use power-ups when a board gets tricky.</p>
+          <div class="hero-actions">
+            <a class="button button-ivory" href="../../services/#inquiry">Discuss your project</a>
+            <a class="text-link" href="../../wordsearchandchill/">Explore the game</a>
+          </div>
+        </div>
+        <figure class="work-screens">
+          <img src="../../assets/wordsearchandchill/board-paths.jpg" width="519" height="1000" alt="A timed word hunt showing the paths of completed words" fetchpriority="high" />
+          <img src="../../assets/wordsearchandchill/board-celebration.jpg" width="563" height="1000" alt="Confetti fills the board after the player completes the puzzle" />
+        </figure>
+      </div>
+    </section>
+    <section class="development-section wrap" aria-labelledby="scope-title">
+      <h2 id="scope-title">What we delivered</h2>
+      <div class="development-offers">
+        <article>
+          <h3>Gameplay &amp; progression</h3>
+          <p>Touch-based word selection, color feedback for completed words, timed objectives, level progression, and power-ups that offer extra time or letter help.</p>
+        </article>
+        <article>
+          <h3>Mobile interface</h3>
+          <p>In a timed puzzle, a menu would interrupt the word hunt. We put the timer and current objective above the grid and kept power-ups below it. Completed words stay visible as colored paths, so players can check their progress mid-round.</p>
+        </article>
+        <article>
+          <h3>Monetization &amp; analytics</h3>
+          <p>We integrated advertising and Firebase analytics as part of the mobile release.</p>
+        </article>
+        <article>
+          <h3>Android publishing</h3>
+          <p>We optimized the game for mobile, published it on Google Play, and handled post-launch support.</p>
+          <a class="text-link" href="https://play.google.com/store/apps/details?id=com.illusion.wordsearchandchill">View the Google Play listing</a>
+        </article>
+      </div>
+    </section>
+    <section class="development-section wrap development-split" aria-labelledby="engineering-title">
+      <div>
+        <p class="section-label">Engineering example</p>
+        <h2 id="engineering-title">Saving Journey rewards in one transaction</h2>
+      </div>
+      <div>
+        <p>At a Journey milestone, a single claim can add gold and unlock a new Home theme. If the app closes during the claim, the player could lose the reward or collect it twice if those changes are saved separately.</p>
+        <p>We save the wallet, claim record, and theme change together. Automated checks simulate a failed save, a repeat claim, and an interruption after the save. They verify that a failed save leaves the profile intact, a repeat claim pays once, and the celebration can resume on reload without granting the reward again.</p>
+      </div>
+    </section>
+    <section class="work-feature" aria-labelledby="case-contact">
+      <div class="wrap development-split">
+        <h2 id="case-contact">Building a mobile game?</h2>
+        <div><p>We partner with studios and publishers from early prototypes through production and release.</p><a class="button" href="../../services/#inquiry">Tell us about your project</a></div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-bottom">
+      <span>© 2026 Illusion Interactive</span>
+      <div class="footer-links"><a href="../../services/#selected-work">Development services</a><a href="../../privacypolicy/">Privacy Policy</a><a href="../../support/">Player support</a></div>
+    </div>
+  </footer>
+</body>
+</html>

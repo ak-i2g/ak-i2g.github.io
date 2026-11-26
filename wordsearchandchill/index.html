@@ -357,6 +357,55 @@
     .play-steps h3 { margin: 0 0 12px; font-size: clamp(1.35rem, 2.8vw, 1.75rem); font-weight: 700; letter-spacing: -.025em; }
     .play-steps p { margin: 0; max-width: 430px; color: var(--muted); line-height: 1.75; font-size: 1rem; }
 
+    .journey-section { border-top: 1px solid var(--line); }
+
+    .journey-stops {
+      position: relative;
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 16px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .journey-stops::before {
+      content: "";
+      position: absolute;
+      inset: 5px 12.5% auto;
+      border-top: 2px solid var(--line);
+    }
+
+    .journey-stop {
+      position: relative;
+      display: grid;
+      align-content: start;
+      gap: 12px;
+      padding-top: 24px;
+    }
+
+    .journey-stop::before {
+      content: "";
+      position: absolute;
+      inset: 0 auto auto calc(50% - 6px);
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--teal-deep);
+    }
+
+    .journey-stop img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+
+    .journey-stop h3 { margin: 0; font-size: 1.15rem; }
+    .journey-stop p { margin: 4px 0 0; color: var(--muted); font-size: 0.9rem; }
+
     .mascot-panel {
       display: grid;
       grid-template-columns: minmax(220px, 0.36fr) minmax(0, 1fr);
@@ -548,6 +597,18 @@
       .play-guide { grid-template-columns: 1fr; gap: 30px; }
       .play-board img { width: min(240px, 74vw); }
       .play-steps li { padding: 22px 0; }
+      .journey-stops { grid-template-columns: 1fr; }
+      .journey-stops::before {
+        inset: 5px auto 5px 5px;
+        border-top: 0;
+        border-left: 2px solid var(--line);
+      }
+      .journey-stop {
+        grid-template-columns: minmax(0, 112px) minmax(0, 1fr);
+        align-items: center;
+        padding: 0 0 0 24px;
+      }
+      .journey-stop::before { left: 0; }
       .screenshots { grid-template-columns: repeat(4, 76vw); }
       html { scroll-padding-top: 150px; }
 
@@ -600,7 +661,7 @@
             </svg>
             Get it on Google Play
           </a>
-          <a class="button secondary" href="#screenshots">See gameplay</a>
+          <a class="button secondary" href="#journey">Explore Journey</a>
         </div>
         <div class="mascot-note">
           <img src="../assets/wordsearchandchill/owl.jpg" alt="" />
@@ -624,7 +685,7 @@
     <section class="section play-section" id="features" aria-labelledby="features-title">
       <div class="section-heading">
         <h2 id="features-title">Your next word is on the board.</h2>
-        <p>A target to reach, a timer to beat, and a few helpful boosts along the way.</p>
+        <p>Find the words each level asks for, with timed challenges and helpful boosts along the way.</p>
       </div>
       <div class="play-guide">
         <figure class="play-board">
@@ -634,9 +695,34 @@
         <ol class="play-steps">
           <li><h3>Check your target.</h3><p>Look above the grid to see what the level asks for. You might need words of a certain length, a target count, or a special goal.</p></li>
           <li><h3>Trace the words you find.</h3><p>Swipe through the letters to make a word. Completed words leave a coloured path across the grid, so you can see each find.</p></li>
-          <li><h3>Keep an eye on the clock.</h3><p>Reach the target before time runs out. If you get stuck, extra time, letter help, and hints can help you through a tricky board.</p></li>
+          <li><h3>Watch the timer on timed levels.</h3><p>Reach the target before time runs out. If you get stuck, extra time, letter help, and hints can help you through a tricky board.</p></li>
         </ol>
       </div>
+    </section>
+
+    <section class="section journey-section" id="journey" aria-labelledby="journey-title">
+      <div class="section-heading">
+        <h2 id="journey-title">Explore the Journey map.</h2>
+        <p>Solve puzzles, collect milestone rewards, and unlock cozy reading spots. Here are four stops along the way. You can use any unlocked spot as your Home background.</p>
+      </div>
+      <ol class="journey-stops" role="list">
+        <li class="journey-stop">
+          <img src="../assets/wordsearchandchill/journey-quiet-bookshop.jpg" width="256" height="454" alt="" loading="lazy" decoding="async" />
+          <div><h3>Quiet Bookshop</h3><p>Starting spot</p></div>
+        </li>
+        <li class="journey-stop">
+          <img src="../assets/wordsearchandchill/journey-sunlit-library.jpg" width="256" height="454" alt="" loading="lazy" decoding="async" />
+          <div><h3>Sunlit Library</h3><p>After level 30</p></div>
+        </li>
+        <li class="journey-stop">
+          <img src="../assets/wordsearchandchill/journey-garden-reading-nook.jpg" width="256" height="454" alt="" loading="lazy" decoding="async" />
+          <div><h3>Garden Reading Nook</h3><p>After level 100</p></div>
+        </li>
+        <li class="journey-stop">
+          <img src="../assets/wordsearchandchill/journey-rainy-window-seat.jpg" width="256" height="454" alt="" loading="lazy" decoding="async" />
+          <div><h3>Rainy Window Seat</h3><p>After level 190</p></div>
+        </li>
+      </ol>
     </section>
 
     <section class="section" aria-labelledby="mascot-title">
