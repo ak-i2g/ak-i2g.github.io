@@ -1,0 +1,104 @@
+.welcome-inner, .park-guide {
+  width:min(1120px,calc(100% - 32px));
+}
+.welcome-inner {
+  grid-template-columns:minmax(0,.92fr) minmax(0,.86fr);
+  min-height:clamp(560px,calc(100vh - 112px),640px);
+  padding-block:clamp(34px,5vw,64px);
+}
+.park-welcome h1 {
+  font-size:clamp(3.1rem,7.2vw,6.1rem);
+  line-height:1;
+}
+.park-welcome p {
+  max-width:43ch;
+  font-size:clamp(1.06rem,2vw,1.28rem);
+}
+.park-stage {
+  position:relative;
+  padding:12% 0 0 15%;
+}
+.park-poster {
+  position:absolute;
+  top:0;
+  left:0;
+  width:42%;
+  height:auto;
+  border:3px solid #f5c884;
+  border-radius:18px;
+  transform:rotate(-6deg);
+}
+.park-board {
+  position:relative;
+  display:block;
+  width:100%;
+  height:auto;
+  border:4px solid #f5c884;
+  border-radius:24px;
+}
+.park-guide { padding-block:clamp(36px,6vw,80px); }
+.park-guide h2 { font-size:clamp(32px,4vw,48px); margin:0 0 28px; letter-spacing:-.04em; }
+.store-status { color:#ffdc91; font-weight:700; }
+.level-shots {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:clamp(16px,3vw,36px);
+}
+.level-shots a {
+  display:block;
+  border-radius:16px;
+  overflow:hidden;
+  background:#afe0fa;
+  cursor:zoom-in;
+}
+.level-shots img {
+  display:block;
+  width:100%;
+  aspect-ratio:636 / 870;
+  height:auto;
+  object-fit:contain;
+}
+@media(max-width:760px) {
+  .welcome-inner { grid-template-columns:1fr; gap:28px; min-height:auto; }
+  .park-stage { width:min(100%,520px); justify-self:center; padding:10% 0 0 9%; }
+}
+@media(max-width:600px) {
+  .level-shots { grid-template-columns:1fr; max-width:400px; margin-inline:auto; }
+  .nav-links { gap:10px; }
+}
+@media(max-width:375px) {
+  .nav { flex-wrap:wrap; padding-block:12px; }
+}
+
+.driver-section {
+  background:#fae8c8;
+  border-bottom:1px solid #e5c897;
+}
+.driver-lineup {
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:clamp(20px,4vw,60px);
+}
+.driver-lineup figure { margin:0; }
+.driver-lineup img {
+  display:block;
+  width:100%;
+  max-width:280px;
+  height:auto;
+}
+.driver-lineup h3 {
+  margin:16px 0 6px;
+  font-size:clamp(24px,3vw,36px);
+  letter-spacing:-.04em;
+}
+.driver-lineup p { margin:0; max-width:29ch; }
+@media(max-width:600px) {
+  .driver-lineup { grid-template-columns:1fr; }
+  .driver-lineup figure {
+    display:grid;
+    grid-template-columns:minmax(90px,34%) 1fr;
+    align-items:center;
+    gap:18px;
+  }
+  .driver-lineup h3 { margin-top:0; }
+}
